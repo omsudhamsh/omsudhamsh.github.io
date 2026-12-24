@@ -2,8 +2,8 @@ import { published } from '../../lib/db'
 import { Title, Brand, Out, Arrow } from '../../components/ui'
 import Plane from '../../components/plane'
 export const metadata = { title: 'Contact' }
-export default function Contact() {
-  const { contact, socials } = published()
+export default async function Contact() {
+  const { contact, socials } = await published()
   const channels = ['X', 'LinkedIn']
     .map((label) => {
       const link = socials.find(

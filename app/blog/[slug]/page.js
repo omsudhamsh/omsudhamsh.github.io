@@ -8,7 +8,7 @@ import { notFound } from 'next/navigation'
 import { ArrowLeft } from 'lucide-react'
 async function get(params) {
   const { slug } = await params
-  return published().posts.find((p) => p.slug.toLowerCase() === slug.toLowerCase())
+  return (await published()).posts.find((p) => p.slug.toLowerCase() === slug.toLowerCase())
 }
 export async function generateMetadata({ params }) {
   const p = await get(params)

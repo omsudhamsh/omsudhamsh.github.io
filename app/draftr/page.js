@@ -2,8 +2,8 @@ import { published } from '../../lib/db'
 import { Title, Brand, Out } from '../../components/ui'
 import Plane from '../../components/plane'
 export const metadata = { title: 'Draftr' }
-export default function Draftr() {
-  const d = published().draftr
+export default async function Draftr() {
+  const d = (await published()).draftr
   return (
     <>
       <Title title={d.title} sub={d.line} />

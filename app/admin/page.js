@@ -5,7 +5,7 @@ import './admin.css'
 export const metadata = { title: 'Portfolio Admin', robots: { index: false, follow: false } }
 export default async function Admin() {
   return (await session()) ? (
-    <Dashboard initial={snapshot()} />
+    <Dashboard initial={await snapshot()} />
   ) : (
     <Login configured={configured()} />
   )

@@ -6,7 +6,7 @@ export const metadata = { title: 'Articles' }
 export default async function Blog({ searchParams }) {
   const { post } = await searchParams
   if (typeof post === 'string' && /^[\w-]+$/.test(post)) redirect('/blog/' + post)
-  const { posts, externalArticles, publications } = published()
+  const { posts, externalArticles, publications } = await published()
   return (
     <>
       <Title title="Articles" />

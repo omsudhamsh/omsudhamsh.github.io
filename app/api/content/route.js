@@ -1,4 +1,4 @@
-import { db } from '../../../lib/db'
+import { saveContent } from '../../../lib/db'
 import { safeRequest, session, fail } from '../../../lib/auth'
 import { schema } from '../../../lib/content'
 export async function PUT(req) {
@@ -13,10 +13,8 @@ export async function PUT(req) {
   if (!Number.isSafeInteger(revision)) return fail('Missing revision.')
   const text = JSON.stringify(validated.data)
   if (Buffer.byteLength(text) > 8000000) return fail('Content exceeds 8 MB.')
-  const result = db()
-    .prepare('UPDATE portfolio SET revision=revision+1,data=? WHERE id=1 AND revision=?')
-    .run(text, revision)
-  if (!result.changes)
+  const result = await saveContent(revision, validated.data)
+  if (!result)
     return fail('Changes were saved in another tab. Reload before editing again.', 409)
-  return Response.json({ revision: revision + 1, data: validated.data })
+  return Response.json({ revision: result.revision, data: result.data })
 }

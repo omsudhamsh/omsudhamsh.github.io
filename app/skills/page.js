@@ -2,8 +2,8 @@ import { published } from '../../lib/db'
 import { Title, Out, Brand, Arrow } from '../../components/ui'
 import { Tags } from '../../components/tags'
 export const metadata = { title: 'Skills' }
-export default function Skills() {
-  const { skills, stats, profiles } = published()
+export default async function Skills() {
+  const { skills, stats, profiles } = await published()
   return (
     <>
       <Title title="Technical range." />

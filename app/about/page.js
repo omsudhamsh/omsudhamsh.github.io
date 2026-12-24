@@ -3,8 +3,8 @@ import { asset } from '../../lib/content'
 import { Title, Out } from '../../components/ui'
 import { Award, Mail, MapPin, GraduationCap, ArrowUpRight, Trophy, FileText } from 'lucide-react'
 export const metadata = { title: 'About' }
-export default function About() {
-  const { hero, about, certs, education, experience } = published()
+export default async function About() {
+  const { hero, about, certs, education, experience } = await published()
   const { milestone: m } = about
   return (
     <>

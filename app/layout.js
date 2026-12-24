@@ -13,8 +13,8 @@ export const metadata = {
   description:
     'Om Sudhamsh — AI & Full-Stack Developer. RAG pipelines, LLM apps, and scalable interfaces.',
 }
-export default function Layout({ children }) {
-  const { contact } = published()
+export default async function Layout({ children }) {
+  const { contact } = await published()
   return (
     <html lang="en">
       <body>

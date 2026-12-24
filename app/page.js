@@ -7,8 +7,8 @@ import { Location, Rotate } from '../components/live'
 import Plane from '../components/plane'
 import { Brand, Out, Arrow } from '../components/ui'
 
-export default function Home() {
-  const { hero, about, draftr, socials, profiles, gallery } = published()
+export default async function Home() {
+  const { hero, about, draftr, socials, profiles, gallery } = await published()
   const socialLinks = [...socials.slice(0, 4), ...profiles]
   return (
     <>
