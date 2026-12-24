@@ -1,0 +1,557 @@
+{
+  "hero": {
+    "eyebrow": "AI & FULL-STACK DEVELOPER",
+    "words": [
+      "AI Models.",
+      "RAG Pipelines.",
+      "Full-Stack Web Apps.",
+      "Chatbots."
+    ],
+    "line": "Bridging LLMs and real interfaces - from Hyderabad, India.",
+    "photo": "./assets/images/Photo.png",
+    "resume": "assets/resume/OmSudhamshPadma..pdf"
+  },
+  "about": {
+    "eyebrow": "NOW",
+    "title": "Deep in RAG pipelines.",
+    "line": "Optimizing retrieval-augmented generation for production-grade LLM systems.",
+    "milestone": {
+      "mark": "01",
+      "title": "Runner-Up",
+      "org": "Convergence '25 Hackathon",
+      "link": "https://drive.google.com/file/d/1USVXZoMY3oKVAWsekMqUnU9U9Lh3l4QC/view?usp=sharing"
+    },
+    "info": [
+      {
+        "icon": "fas fa-envelope",
+        "text": "omsudhamsh@gmail.com"
+      },
+      {
+        "icon": "fas fa-location-dot",
+        "text": "Hyderabad, India"
+      },
+      {
+        "icon": "fas fa-graduation-cap",
+        "text": "B.Tech CSE - AI & ML"
+      }
+    ]
+  },
+  "stats": [
+    {
+      "value": 95,
+      "label": "% accuracy focus in RAG"
+    },
+    {
+      "value": 25,
+      "label": "+ AI hackathons"
+    },
+    {
+      "value": 15,
+      "label": "+ full-stack AI tools"
+    }
+  ],
+  "skills": [
+    {
+      "id": "genai",
+      "label": "GenAI / LLMs",
+      "items": [
+        "Prompt Engineering",
+        "LangChain",
+        "RAG",
+        "Conversational AI"
+      ]
+    },
+    {
+      "id": "ml",
+      "label": "ML & NLP",
+      "items": [
+        "NLP",
+        "Sentiment Analysis",
+        "Intent Detection",
+        "Deep Learning"
+      ]
+    },
+    {
+      "id": "lang",
+      "label": "Languages",
+      "items": [
+        "Python",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "SQL",
+        "Java"
+      ]
+    },
+    {
+      "id": "front",
+      "label": "Frontend",
+      "items": [
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Next.js"
+      ]
+    },
+    {
+      "id": "back",
+      "label": "Backend & AI",
+      "items": [
+        "FastAPI",
+        "REST APIs",
+        "Hugging Face",
+        "Gemini API",
+        "Groq API"
+      ]
+    },
+    {
+      "id": "data",
+      "label": "Data & Tools",
+      "items": [
+        "Pandas",
+        "NumPy",
+        "Supabase",
+        "Git",
+        "GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Disaster Grid",
+      "category": "civic",
+      "description": "Combines satellite imagery, local crisis reports and sensor readings to help responders prioritize areas across India. Each grid cell explains why it needs attention.",
+      "tags": [
+        "React",
+        "FastAPI",
+        "Multimodal AI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/disaster-grid"
+        },
+        {
+          "label": "Live",
+          "url": "https://disaster-grid.vercel.app/"
+        }
+      ],
+      "image": "/assets/projects/disaster.jpg",
+      "badge": "Core Project"
+    },
+    {
+      "title": "MessMode Swiggy",
+      "category": "web",
+      "description": "Helps hostel students decide whether to eat at the mess or order in by comparing the weekly menu with their food preferences.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "FastAPI",
+        "OCR"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/messmode-swiggy"
+        }
+      ],
+      "image": "/assets/projects/mess.png",
+      "badge": "Latest"
+    },
+    {
+      "title": "Gridlock-AI",
+      "category": "civic",
+      "description": "Simulates Bengaluru traffic, forecasts congestion and recommends interventions for busy corridors.",
+      "tags": [
+        "TypeScript",
+        "React",
+        "FastAPI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/Gridlock-AI"
+        },
+        {
+          "label": "Live",
+          "url": "https://gridlock-ai-sable.vercel.app/"
+        }
+      ],
+      "image": "/assets/projects/gridlock.jpg",
+      "badge": ""
+    },
+    {
+      "title": "Captcha Recognition Using CNN",
+      "category": "vision",
+      "description": "A computer vision study on recognizing distorted characters in CAPTCHA images with a convolutional neural network.",
+      "tags": [
+        "Python",
+        "TensorFlow",
+        "Keras"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/captcha-recognition-using-cnn-rtp-b14"
+        }
+      ],
+      "image": "",
+      "badge": ""
+    },
+    {
+      "title": "Multi Agent System",
+      "category": "ai",
+      "description": "AgentOS coordinates seven specialized AI agents to plan, execute, test and summarize tasks in one workspace.",
+      "tags": [
+        "Next.js",
+        "FastAPI",
+        "Gemini"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/Multi-Agent-System"
+        }
+      ],
+      "image": "",
+      "badge": ""
+    },
+    {
+      "title": "Silent Link",
+      "category": "vision",
+      "description": "An offline Android app that translates sign language into text and turns typed or spoken replies into sign animations.",
+      "tags": [
+        "Android",
+        "MediaPipe",
+        "TensorFlow Lite"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/silent_link"
+        },
+        {
+          "label": "With Akhil Arvapalli",
+          "url": "https://github.com/akhil-arvapalli/"
+        }
+      ],
+      "image": "",
+      "badge": ""
+    },
+    {
+      "title": "RAG Chatbot Application",
+      "category": "ai",
+      "description": "Context-aware conversational AI built on a semantic retrieval pipeline.",
+      "tags": [
+        "React",
+        "LangChain",
+        "Gemini",
+        "FastAPI"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/rag-chatbot",
+          "icon": "fab fa-github"
+        }
+      ]
+    },
+    {
+      "title": "AskData - AI Data Platform",
+      "category": "ai",
+      "description": "Natural language to SQL, with real-time query execution and a clean UI.",
+      "tags": [
+        "React",
+        "FastAPI",
+        "Groq LLM",
+        "SQLite"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/nl-sql",
+          "icon": "fab fa-github"
+        },
+        {
+          "label": "Live",
+          "url": "https://nl-sql-teal.vercel.app/",
+          "icon": "fas fa-arrow-up-right-from-square"
+        }
+      ],
+      "image": "/assets/projects/askdata.jpg"
+    },
+    {
+      "title": "Prompt Generator",
+      "category": "web",
+      "description": "Structured prompt builder for datasets, with a 0-100 quality scoring system.",
+      "tags": [
+        "React",
+        "Tailwind",
+        "shadcn/ui",
+        "Gemini API"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omsudhamsh/prompt-generator",
+          "icon": "fab fa-github"
+        },
+        {
+          "label": "Live",
+          "url": "https://omsudhamsh.github.io/prompt-generator/",
+          "icon": "fas fa-arrow-up-right-from-square"
+        }
+      ],
+      "image": "/assets/projects/prompt.jpg"
+    }
+  ],
+  "gallery": [
+    {
+      "title": "HackLeague - Google (MU)",
+      "image": "./assets/images/mlrd.jpg",
+      "alt": "HackLeague"
+    },
+    {
+      "title": "AI for Good - NIAT",
+      "image": "./assets/images/gal-5.png",
+      "alt": "AI for Good"
+    },
+    {
+      "title": "AI Day",
+      "image": "./assets/images/gal-4.jpg",
+      "alt": "AI Day"
+    },
+    {
+      "title": "React & Microsoft",
+      "image": "./assets/images/React-Msft.jpeg",
+      "alt": "React and Microsoft"
+    },
+    {
+      "title": "Runner Up",
+      "image": "./assets/images/gal-1.jpg",
+      "alt": "Runner Up"
+    },
+    {
+      "title": "Open Source Day",
+      "image": "./assets/images/gal-3.JPG",
+      "alt": "Open Source Day"
+    },
+    {
+      "title": "Aleph Zero, J-Hub",
+      "image": "./assets/images/gal-2.jpg",
+      "alt": "Aleph Zero, J-Hub"
+    }
+  ],
+  "draftr": {
+    "eyebrow": "COMMUNITY",
+    "title": "Draftr",
+    "line": "A community I run for AI, tech, and career growth.",
+    "heading": "Follow the Draftr WhatsApp Channel",
+    "body": "Free events, resources, and many more Hyderabad tech updates for AI, builders, and career growth.",
+    "url": "https://whatsapp.com/channel/0029Vb7dohRLI8YdaiqwVa3A",
+    "cta": "Follow Channel",
+    "updates": []
+  },
+  "certs": [
+    {
+      "title": "IBM Cloud Essentials",
+      "url": "https://www.credly.com/badges/a742ceb4-af56-4481-bd5f-ba2af1025002/linked_in_profile"
+    },
+    {
+      "title": "Cisco Networking Academy",
+      "url": "https://www.credly.com/badges/76a8419e-dde3-4106-a26f-337cbc7f26bb/public_url"
+    },
+    {
+      "title": "Python for Data Science",
+      "url": "https://drive.google.com/file/d/1BszxzwzXTK7QlGaPF-aJwVdkHswE-1zk/view"
+    },
+    {
+      "title": "MS Intro to ML",
+      "url": "https://learn.microsoft.com/en-us/users/omsudhamsh-2001/achievements/bcze8jpd?ref=https%3A%2F%2Fwww.credly.com%2F"
+    },
+    {
+      "title": "Deep Learning (TensorFlow)",
+      "url": "https://courses.cognitiveclass.ai/certificates/6e80b58f92e2427f86bf5e7304bcfe27"
+    },
+    {
+      "title": "Salesforce Agentforce",
+      "url": "https://trailhead.salesforce.com/en/credentials/certification-detail-print/?searchString=XwtLkzmbFJV8eXMAKE/iC3X5wNHy9cmrrpP21TsIc92urlWE+TSvPZWSc/DmI/j9"
+    },
+    {
+      "title": "Google GenAI",
+      "url": "https://drive.google.com/file/d/1T_k-MBZr4C7DsPPYrVD4gfY5RVfIoShF/view?usp=sharing",
+      "highlight": true
+    }
+  ],
+  "experience": [
+    {
+      "title": "Creative Lead",
+      "org": "NextGen Nexus"
+    },
+    {
+      "title": "Student Volunteer",
+      "org": "Microsoft AI Innovators Hub",
+      "url": "https://www.linkedin.com/in/omsudhamsh/overlay/Position/2655080503/treasury/?profileId=ACoAAEUVtQQBmUsYwnAJxMd0IjQDOPqvIH4BmTo"
+    },
+    {
+      "title": "Graphic Designer",
+      "org": "E-Cell CMRCET"
+    }
+  ],
+  "education": {
+    "title": "B.Tech CSE (AI & ML)",
+    "org": "CMR College of Engineering & Technology · GPA 8.36"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/omsudhamsh",
+      "icon": "fab fa-github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/omsudhamsh",
+      "icon": "fab fa-linkedin"
+    },
+    {
+      "label": "Twitter / X",
+      "url": "https://x.com/om_sudhamsh",
+      "icon": "fab fa-twitter"
+    },
+    {
+      "label": "Google Skills",
+      "url": "https://www.skills.google/public_profiles/4b1a8fbb-e8d1-4f9d-a95a-469f78caa376",
+      "icon": "fab fa-google"
+    },
+    {
+      "label": "CodeChef",
+      "url": "https://www.codechef.com/users/omsudhamsh",
+      "icon": "fas fa-code"
+    },
+    {
+      "label": "Codeforces",
+      "url": "https://codeforces.com/profile/omsudhamsh",
+      "icon": "fas fa-terminal"
+    },
+    {
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/omsudhamsh/",
+      "icon": "fas fa-laptop-code"
+    },
+    {
+      "label": "Draftr Channel",
+      "url": "https://whatsapp.com/channel/0029Vb7dohRLI8YdaiqwVa3A",
+      "icon": "fab fa-whatsapp"
+    }
+  ],
+  "contact": {
+    "email": "omsudhamsh@gmail.com",
+    "note": "Built with intent."
+  },
+  "profiles": [
+    {
+      "label": "CodeChef",
+      "url": "https://www.codechef.com/users/om_sudhamsh",
+      "handle": "om_sudhamsh"
+    },
+    {
+      "label": "Codeforces",
+      "url": "https://codeforces.com/profile/om_sudhamsh",
+      "handle": "om_sudhamsh"
+    },
+    {
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/om_sudhamsh/",
+      "handle": "om_sudhamsh"
+    }
+  ],
+  "posts": [
+    {
+      "title": "How RAG Works: Retrieval-Augmented Generation Explained Simply",
+      "slug": "how-RAG-works",
+      "author": "Om Sudhamsh",
+      "date": "2026-07-17",
+      "readTime": "4 min read",
+      "excerpt": "Demystifying RAG: From PDFs to intelligent responses in plain English",
+      "tags": [
+        "RAG",
+        "Vector Embedding",
+        "Generative AI",
+        "LLM",
+        "AI"
+      ],
+      "published": true,
+      "body": "# How RAG Works: Retrieval-Augmented Generation Explained Simply\n\n*By Om Sudhamsh · 17/07/2026*\n\n## Context\n\nLarge Language Models (LLMs) are powerful, but they do not automatically know everything about your private documents, company data, notes, or newly created information.\n\nSuppose you have a **100-page PDF document** and want to ask questions about it.\n\nOne approach would be to send the entire document to the model every time you ask a question. But this can be inefficient, expensive, and limited by the model's context window.\n\nThis is where **RAG — Retrieval-Augmented Generation** comes in.\n\nIn simple terms:\n\n> **RAG retrieves the most relevant information from your data and gives only that information to the language model so it can generate a better answer.**\n\nThe process can be understood as:\n\n**Retrieve → Augment → Generate**\n\n* **Retrieval:** Find the most relevant information from existing data.\n* **Augmentation:** Add the retrieved information as context to the user's question.\n* **Generation:** Let the language model generate an answer using that context.\n\n---\n\n## Challenge\n\nImagine we have a PDF containing 100 pages of textual information.\n\nA user asks:\n\n> \"What is a programming language?\"\n\nThe answer might exist somewhere on page 63.\n\nWithout RAG, we might have to provide a huge amount of text to the model or rely entirely on what the model already learned during training.\n\nRAG solves this by finding the **small portion of the document that is most relevant to the question**.\n\nBut how does a computer understand which text is relevant?\n\nThis is where **vector embeddings** and **similarity search** come into the picture.\n\n---\n\n## What Changed\n\n### Step 1: Load the Document\n\nLet's take a simple example:\n\n```text\n100-Page PDF Document\n```\n\nThe first step is to load and parse the document.\n\nThe system extracts textual content from the PDF.\n\n```text\nPDF\n ↓\nDocument Parser\n ↓\nExtracted Text\n```\n\n---\n\n### Step 2: Split the Text into Chunks\n\nInstead of storing the entire 100-page document as one massive piece of text, the extracted content is divided into smaller sections called **chunks**.\n\nFor example:\n\n```text\n100-Page PDF\n      │\n      ▼\nExtract Text\n      │\n      ▼\n┌─────────────┐\n│   Chunk 1   │\n├─────────────┤\n│   Chunk 2   │\n├─────────────┤\n│   Chunk 3   │\n├─────────────┤\n│     ...     │\n├─────────────┤\n│   Chunk N   │\n└─────────────┘\n```\n\nA chunk might contain a paragraph such as:\n\n> \"A programming language is a formal language used to give instructions to computers and build software that solves real-world problems.\"\n\nBreaking documents into chunks makes it easier to retrieve only the information relevant to a user's question.\n\n---\n\n### Step 3: Convert Chunks into Vector Embeddings\n\nComputers need a numerical representation of text to compare its **semantic meaning**.\n\nAn **embedding model** converts each chunk into a high-dimensional numerical vector.\n\nA simplified conceptual example might look like this:\n\n```text\nText:\n\"A programming language is used to give instructions to computers.\"\n\n                │\n                ▼\n        Embedding Model\n                │\n                ▼\n[0.34, 0.81, 0.12, 0.67, 0.45, ...]\n```\n\nIn real-world systems, embeddings usually contain hundreds or thousands of dimensions.\n\nThe important idea is that texts with **similar meanings tend to have vectors that are closer together in the embedding space**.\n\nFor example:\n\n```text\n\"Java is a programming language.\"\n\n            and\n\n\"Python is a language used for programming.\"\n```\n\nAlthough the sentences use different words, their meanings are related. A good embedding model should represent them relatively close to each other in vector space.\n\nThese embeddings can then be stored in a **vector database** or vector-enabled storage system.\n\n```text\nDocument Chunks\n      │\n      ▼\nEmbedding Model\n      │\n      ▼\nVector Embeddings\n      │\n      ▼\n┌────────────────────┐\n│   Vector Database  │\n│                    │\n│ Chunk 1 → Vector 1 │\n│ Chunk 2 → Vector 2 │\n│ Chunk 3 → Vector 3 │\n│ ...                │\n└────────────────────┘\n```\n\nDepending on the application, this database can run locally or be hosted in the cloud.\n\n---\n\n### Step 4: The User Asks a Question\n\nNow suppose the user asks:\n\n> \"What is a programming language?\"\n\nThe question is passed through the **same embedding model**.\n\n```text\nUser Question\n\"What is a programming language?\"\n\n             │\n             ▼\n      Embedding Model\n             │\n             ▼\n[0.32, 0.79, 0.15, 0.65, 0.41, ...]\n```\n\nNow both the document chunks and the user's query exist in the same vector space.\n\n---\n\n### Step 5: Find Similar Information\n\nThe system compares the query embedding with the stored document embeddings.\n\nOne commonly used similarity metric is **cosine similarity**.\n\nConceptually:\n\n```text\n                  User Query Vector\n                         │\n                         ▼\n                 Similarity Search\n                  /      |      \\\n                 /       |       \\\n                ▼        ▼        ▼\n             Chunk 1   Chunk 2   Chunk 3\n               0.31      0.94      0.52\n                         │\n                         ▼\n                  Most Relevant\n                     Chunk\n```\n\nHere, Chunk 2 has the highest similarity score.\n\nTherefore, instead of retrieving all 100 pages, the system retrieves only the most relevant chunks.\n\nThis is the **Retrieval** part of RAG.\n\n---\n\n### Step 6: Augment the Prompt\n\nThe retrieved information is added to the user's original question as additional context.\n\nConceptually, the model receives something like:\n\n```text\nCONTEXT:\n\n\"A programming language is a formal language used to give\ninstructions to computers and build software that solves\nreal-world problems.\"\n\nQUESTION:\n\n\"What is a programming language?\"\n\nINSTRUCTION:\n\nAnswer the question using the provided context.\n```\n\nThis is the **Augmentation** part.\n\nThe language model now has relevant external information that it can use while generating its response.\n\n---\n\n### Step 7: Generate the Answer\n\nFinally, the LLM generates an answer based on the retrieved context.\n\n```text\nUser Question\n      │\n      ▼\nCreate Query Embedding\n      │\n      ▼\nSearch Vector Database\n      │\n      ▼\nRetrieve Relevant Chunks\n      │\n      ▼\nAdd Chunks to Prompt\n      │\n      ▼\n┌───────────────────┐\n│        LLM        │\n└───────────────────┘\n      │\n      ▼\nGenerated Answer\n```\n\nThis completes the RAG pipeline.\n\nThe complete architecture looks like this:\n\n```text\n                 DOCUMENT INGESTION\n\n┌─────────────┐\n│  PDF / Data │\n└──────┬──────┘\n       │\n       ▼\n┌─────────────┐\n│ Parse Text  │\n└──────┬──────┘\n       │\n       ▼\n┌─────────────┐\n│ Split into  │\n│   Chunks    │\n└──────┬──────┘\n       │\n       ▼\n┌─────────────┐\n│ Embedding   │\n│   Model     │\n└──────┬──────┘\n       │\n       ▼\n┌─────────────┐\n│   Vector    │\n│  Database   │\n└──────┬──────┘\n       │\n       │\n       │         QUESTION & ANSWERING\n       │\n       │     ┌─────────────┐\n       │     │ User Query  │\n       │     └──────┬──────┘\n       │            │\n       │            ▼\n       │     ┌─────────────┐\n       │     │ Embedding   │\n       │     │   Model     │\n       │     └──────┬──────┘\n       │            │\n       ▼            ▼\n┌─────────────────────────┐\n│    Similarity Search    │\n└────────────┬────────────┘\n             │\n             ▼\n┌─────────────────────────┐\n│ Retrieve Relevant Data  │\n└────────────┬────────────┘\n             │\n             ▼\n┌─────────────────────────┐\n│ Context + User Question │\n└────────────┬────────────┘\n             │\n             ▼\n┌─────────────────────────┐\n│           LLM           │\n└────────────┬────────────┘\n             │\n             ▼\n┌─────────────────────────┐\n│    Generated Answer     │\n└─────────────────────────┘\n```\n\n---\n\n## Where Can We Use RAG in Daily Life?\n\nRAG can be useful whenever we want an AI system to answer questions using a **specific collection of information**.\n\nSome examples include:\n\n### Personal Document Assistant\n\nUpload your notes, books, PDFs, or documents and ask questions directly.\n\n```text\nMy Documents → RAG → Ask Questions\n```\n\nInstead of manually searching through hundreds of pages, the system retrieves the relevant sections for you.\n\n### College Study Assistant\n\nStudents can create a RAG system using:\n\n* Lecture notes\n* Textbooks\n* Lab manuals\n* Research papers\n* Previous study material\n\nThen ask questions such as:\n\n> \"Explain regularization based on my Deep Learning notes.\"\n\nThe system retrieves relevant information from the uploaded material before generating the answer.\n\n### Company Knowledge Base\n\nOrganizations can use RAG to build internal assistants using:\n\n* Company documentation\n* HR policies\n* Technical documentation\n* Product manuals\n* Internal knowledge bases\n\nEmployees can ask questions and receive answers grounded in company-specific information.\n\n### Customer Support\n\nA support chatbot can retrieve information from product documentation and FAQs before answering customer questions.\n\n### Code Documentation Assistant\n\nDevelopers can index project documentation or parts of a codebase and use retrieval to find relevant context when asking technical questions.\n\n---\n\n## Why Can RAG Be Fast?\n\nThe document processing and embedding generation can be performed **before the user asks a question**.\n\nThis means the system does not need to process the entire 100-page PDF every time.\n\nInstead:\n\n```text\nOne-Time Processing:\n\nPDF → Parse → Chunk → Embed → Store\n```\n\nThen, for each question:\n\n```text\nQuestion\n   ↓\nEmbed Query\n   ↓\nSearch Stored Vectors\n   ↓\nRetrieve Top Matches\n   ↓\nSend Relevant Context to LLM\n   ↓\nAnswer\n```\n\nOnly a small number of relevant chunks need to be retrieved and passed to the model.\n\nVector databases are specifically designed to perform this kind of similarity search efficiently, making retrieval fast even when working with large collections of documents.\n\n---\n\n## Can RAG Work Offline?\n\nYes — a RAG system **can work completely offline** if every component runs locally.\n\nFor example:\n\n```text\nLocal PDF\n    │\n    ▼\nLocal Parser\n    │\n    ▼\nLocal Embedding Model\n    │\n    ▼\nLocal Vector Database\n    │\n    ▼\nLocal LLM\n    │\n    ▼\nOffline RAG Application\n```\n\nThe documents can be stored locally, embeddings can be generated using a local embedding model, and similarity search can be performed using a local vector store.\n\nIf a local LLM is also used, the entire pipeline can run without an internet connection.\n\nHowever, if your RAG application uses cloud-based embedding APIs, hosted databases, or cloud LLM APIs, then an internet connection will still be required.\n\nSo RAG itself is not automatically online or offline — it depends on the architecture you choose.\n\n---\n\n## RAG in One Simple Example\n\nSuppose your document contains:\n\n```text\nJava is an object-oriented programming language widely used\nfor enterprise applications.\n```\n\nThe user asks:\n\n```text\nWhat is Java used for?\n```\n\nThe RAG pipeline works like this:\n\n```text\nUser Question\n      │\n      ▼\nQuery Embedding\n      │\n      ▼\nVector Similarity Search\n      │\n      ▼\nRetrieve:\n\"Java is an object-oriented programming language widely\nused for enterprise applications.\"\n      │\n      ▼\nAdd Retrieved Context\n      │\n      ▼\nLLM\n      │\n      ▼\n\"Java is widely used for building enterprise applications.\"\n```\n\nThat is the basic idea behind RAG.\n\n---\n\n## Takeaways\n\nRAG is one of the most practical ways to connect Large Language Models with external knowledge.\n\nThe core idea is simple:\n\n```text\nDocuments\n    ↓\nChunks\n    ↓\nEmbeddings\n    ↓\nVector Database\n    ↓\nSimilarity Search\n    ↓\nRelevant Context\n    ↓\nLLM\n    ↓\nAnswer\n```\n\nThe key points to remember are:\n\n1. **RAG stands for Retrieval-Augmented Generation.**\n2. Documents are parsed and usually divided into smaller chunks.\n3. An embedding model converts chunks into numerical vectors representing semantic meaning.\n4. These vectors are stored in a vector database or vector-enabled storage system.\n5. The user's query is also converted into an embedding.\n6. Similarity search, often using cosine similarity, helps find relevant chunks.\n7. The retrieved chunks are provided to the LLM as additional context.\n8. The LLM generates an answer based on the user's question and retrieved information.\n9. RAG can reduce the amount of irrelevant information sent to an LLM.\n10. A RAG system can work offline when the embedding model, vector database, documents, and LLM all run locally.\n\nThe simplest way I remember RAG is:\n\n> **Don't ask the AI to remember everything. Find the right information first, then give it to the AI to answer.**\n\nThat's RAG in simple terms.\n\n"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Medium",
+      "label": "@omsudhamsh.ai",
+      "url": "https://medium.com/@omsudhamsh.ai"
+    },
+    {
+      "title": "LinkedIn Newsletter",
+      "label": "From My Desk",
+      "url": "https://www.linkedin.com/newsletters/from-my-desk-7332955488659116032/"
+    }
+  ],
+  "externalArticles": [
+    {
+      "title": "I Gave AI Agents a Seat in My Workspace. Here's What Happened.",
+      "url": "https://www.linkedin.com/pulse/i-gave-ai-agents-seat-my-workspace-heres-what-happened-padma-qcbwf"
+    },
+    {
+      "title": "GPT-6 Astra: The 99.9% Story Is Not What You Think",
+      "url": "https://www.linkedin.com/pulse/gpt-6-astra-999-story-what-you-think-om-sudhamsh-padma-kdkff"
+    },
+    {
+      "title": "The Art of Almost Getting There",
+      "url": "https://www.linkedin.com/pulse/art-almost-getting-om-sudhamsh-padma-w9x9f"
+    },
+    {
+      "title": "How I Missed Two Internship Opportunities",
+      "url": "https://www.linkedin.com/pulse/how-i-missed-two-internship-opportunities-om-sudhamsh-padma-ycggf"
+    },
+    {
+      "title": "The \"8GB\" Phase — My Real Engineering Journey",
+      "url": "https://www.linkedin.com/pulse/8gb-phase-my-real-engineering-journey-om-sudhamsh-padma-iuxhc"
+    },
+    {
+      "title": "The Gap Between Talent and the System",
+      "url": "https://www.linkedin.com/pulse/gap-between-talent-system-om-sudhamsh-padma-afjwe"
+    },
+    {
+      "title": "Behind the Magic of UPI: How India Built the World’s Fastest Payment Revolution",
+      "url": "https://www.linkedin.com/pulse/behind-magic-upi-how-india-built-worlds-fastest-payment-padma-c5hpc"
+    },
+    {
+      "title": "AI Is Operational Now — And That Changes Everything",
+      "url": "https://www.linkedin.com/pulse/ai-operational-now-changes-everything-om-sudhamsh-padma-agapc"
+    },
+    {
+      "title": "Why Does ChatGPT Give You Options? It’s Smarter Than You Think!",
+      "url": "https://www.linkedin.com/pulse/why-does-chatgpt-give-you-options-its-smarter-than-think-padma-vxylc"
+    },
+    {
+      "title": "AI Without Orchestration? That’s Just Noise.",
+      "url": "https://www.linkedin.com/pulse/ai-without-orchestration-thats-just-noise-om-sudhamsh-padma-jrxoc"
+    },
+    {
+      "title": "The MCP Craze That Got Me Curious",
+      "url": "https://www.linkedin.com/pulse/mcp-craze-got-me-curious-om-sudhamsh-padma-rnmxc"
+    },
+    {
+      "title": "Why I Attend Events—It’s Not Just for LinkedIn",
+      "url": "https://www.linkedin.com/pulse/why-i-attend-eventsits-just-linkedin-om-sudhamsh-padma-fdjnc"
+    },
+    {
+      "title": "Prompt Engineering: The Art of Talking to AI Like a Pro",
+      "url": "https://www.linkedin.com/pulse/prompt-engineering-art-talking-ai-like-pro-om-sudhamsh-padma-tv4jc"
+    },
+    {
+      "title": "How Does ChatGPT Work?",
+      "url": "https://www.linkedin.com/pulse/how-does-chatgpt-work-om-sudhamsh-padma-x8soc"
+    }
+  ]
+}

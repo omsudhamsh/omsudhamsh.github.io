@@ -1,0 +1,244 @@
+.editor {
+  margin: 32px auto 0;
+}
+.login {
+  max-width: 425px;
+  margin-top: 9vh;
+}
+.login h1 {
+  margin: 18px 0 25px;
+}
+.login .button {
+  width: 100%;
+  margin-top: 20px;
+}
+.editor h1 {
+  font-size: clamp(26px, 4vw, 43px);
+}
+.editor h2 {
+  font-size: 26px;
+}
+.editor [role='alert'],
+.editor [role='status'] {
+  margin: 12px 0;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: #ffb4ad;
+  background: #371e1e;
+  font-size: 15px;
+}
+.editor [role='status'] {
+  color: #c2edd1;
+  background: #1b3023;
+}
+.editor label:not(.button, .search) {
+  display: block;
+  font-size: 14px;
+  color: #ccc;
+  min-width: 0;
+}
+.editor input:not([type='search']),
+.editor textarea,
+.editor select {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  color: white;
+  border-radius: 12px;
+  border: 1px solid #3b3b3b;
+  background: #1a1a1a;
+  padding: 12px 14px;
+  font-size: 16px;
+}
+.editor textarea {
+  resize: vertical;
+}
+.editor .button {
+  position: relative;
+  overflow: hidden;
+}
+.editor .button:focus-within {
+  outline: 2px solid white;
+}
+.editor input[type='file'] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.editor fieldset {
+  min-width: 0;
+  border-radius: 18px;
+  border: 1px solid #353535;
+  padding: 18px;
+  margin: 0;
+}
+.editor fieldset > :not(:last-child) {
+  margin-bottom: 14px;
+}
+.editor .inputs {
+  border: none;
+  padding: 0;
+  margin: 25px 0;
+}
+.editor .inputs > :not(:last-child) {
+  margin-bottom: 22px;
+}
+.inline,
+.editTitle,
+.adminRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.inline label {
+  flex: 1;
+}
+.inline button {
+  margin-top: 23px;
+}
+.editTitle {
+  margin: 20px 0 28px;
+}
+.editForm {
+  max-width: 760px;
+}
+.editor .markdown {
+  font: 15px/1.7 var(--mono);
+}
+.editor .thumb {
+  width: 70px;
+  height: 70px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.editor a .thumb {
+  margin: 10px 0;
+}
+.saveBar {
+  position: sticky;
+  bottom: 0;
+  padding: 15px 0;
+  background: #0e0e0ef5;
+  border-top: 1px solid #333;
+  z-index: 2;
+}
+.saveBar .actions {
+  justify-content: flex-end;
+}
+.dashboard {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 40px;
+}
+.dashboard aside {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.dashboard aside button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 11px;
+  padding: 11px 15px;
+  color: #aaa;
+}
+.dashboard aside button span {
+  font-size: 12px;
+}
+.dashboard aside button:hover,
+.dashboard aside button[aria-pressed='true'] {
+  color: white;
+  background: #272727;
+}
+.editor .mobileGroup {
+  display: none;
+}
+.manage .editTitle {
+  margin: 0 0 18px;
+}
+.adminRow {
+  padding: 20px 0;
+  border-bottom: 1px solid #323232;
+  overflow-wrap: anywhere;
+}
+.adminRow h3 {
+  font-size: 17px;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+.adminRow a,
+.adminRow p,
+.backup p {
+  color: #aaa;
+  font-size: 14px;
+}
+.adminRow a:hover {
+  color: white;
+}
+.adminRow .actions {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.adminRow .button {
+  font-size: 13px;
+  gap: 6px;
+  padding: 0 12px;
+}
+.delete:hover {
+  color: #ffbab0;
+  background: #45221c;
+}
+.backup {
+  margin-top: 45px;
+}
+.backup p {
+  margin: 12px 0;
+}
+@media (max-width: 850px) {
+  .dashboard {
+    display: block;
+  }
+  .dashboard aside {
+    display: none;
+  }
+  .editor .mobileGroup {
+    display: block;
+    margin-bottom: 25px;
+  }
+  .editTitle {
+    gap: 8px;
+  }
+  .editor .button {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .editor h1 {
+    font-size: 25px;
+  }
+  .editor h2 {
+    font-size: 22px;
+  }
+  .editor .actions {
+    gap: 8px;
+  }
+  .adminRow {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .adminRow .actions {
+    margin-left: 0;
+  }
+  .adminRow .actions button:not(.button) {
+    padding: 9px;
+  }
+  .editor .inline {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .inline label {
+    flex: 1 0 75%;
+  }
+}

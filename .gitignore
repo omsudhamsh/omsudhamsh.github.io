@@ -1,3 +1,6 @@
-.env
-.env.*
+.next/
+node_modules/
+.runtime/
+.env*
 !.env.example
+*.log
